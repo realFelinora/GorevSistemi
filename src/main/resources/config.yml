@@ -1,0 +1,29 @@
+# GorevSistemi ayarları - değiştirince: /gunlukgorev yenile
+
+onek: "<dark_gray>[<gradient:#ffb347:#ff6f91>Görevler</gradient>]</dark_gray> "
+
+# Görevlerin yenilendiği saat dilimi ve saat (0-23).
+# Günlük: her gün bu saatte, haftalık: pazartesi, aylık: ayın 1'i.
+saat-dilimi: Europe/Istanbul
+sifirlama-saati: 0
+
+# herkes-ayni: o dönem tüm oyuncular aynı görevleri alır
+# kisiye-ozel: her oyuncuya havuzdan farklı rastgele görevler
+secim: herkes-ayni
+
+# true: görev bitince ödül direkt verilir. false: oyuncu menüden tıklayıp alır.
+otomatik-odul: false
+
+# İlerlerken aksiyon barında (hotbar üstü) çubuk göster
+aksiyon-bar: true
+
+# Biri görev bitirince tüm sunucuya duyur
+tamamlama-duyurusu: false
+
+# Hile önleme
+koyulan-bloklar-sayilmaz: true    # oyuncunun koyup tekrar kırdığı bloklar KAZ görevine sayılmaz (ekinler olgunsa sayılır)
+spawner-moblari-sayilmaz: false   # spawner'dan çıkan moblar OLDUR görevine sayılmasın mı
+yaratici-mod-sayilmaz: true       # yaratıcı/izleyici modda ilerleme olmaz
+
+# Bu dünyalarda görev ilerlemez
+haric-dunyalar: []

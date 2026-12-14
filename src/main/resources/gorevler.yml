@@ -1,0 +1,181 @@
+# GorevSistemi - görev havuzları
+# Oyun içinden: /gunlukgorev duzenle  (GUI ile ekle/sil/değiştir, ödülleri sandık gibi koy)
+#
+# adet: her dönem havuzdan kaç görev rastgele seçilir (0 = havuzdaki hepsi)
+# tur:  OLDUR, OYUNCU_OLDUR, KAZ, KOY, BALIK, URET, PISIR, YE, CIFTLESTIR, EVCILLESTIR, KIRK, BUYULE, TICARET, YURU, OYNA
+# hedef: Material / mob adları, #tag (#logs, #diamond_ores, #wool) ya da hiç yazma = hepsi sayılır
+# odul.esyalar: "DIAMOND:3" | odul.komutlar: konsoldan çalışır, %oyuncu% = oyuncu adı
+# Not: oyun içinden kaydedince bu açıklamalar kısalır, sorun değil.
+
+gunluk:
+  adet: 3
+  bonus:
+    xp: 200
+    esyalar: ["DIAMOND:2"]
+  gorevler:
+    zombi:
+      ad: "<green>50 Zombi Öldür"
+      ikon: ROTTEN_FLESH
+      tur: OLDUR
+      hedef: [ZOMBIE, ZOMBIE_VILLAGER, HUSK, DROWNED]
+      miktar: 50
+      odul:
+        xp: 100
+        esyalar: ["IRON_INGOT:8"]
+    tas:
+      ad: "<gray>200 Taş Kaz"
+      ikon: STONE
+      tur: KAZ
+      hedef: [STONE, DEEPSLATE, COBBLESTONE, COBBLED_DEEPSLATE, GRANITE, DIORITE, ANDESITE, TUFF]
+      miktar: 200
+      odul:
+        xp: 80
+        esyalar: ["COAL:16", "BREAD:8"]
+    odun:
+      ad: "<gold>64 Odun Kes"
+      ikon: OAK_LOG
+      tur: KAZ
+      hedef: ["#logs"]
+      miktar: 64
+      odul:
+        xp: 60
+        esyalar: ["APPLE:8"]
+    iskelet:
+      ad: "<white>25 İskelet Öldür"
+      ikon: BONE
+      tur: OLDUR
+      hedef: [SKELETON, STRAY, BOGGED]
+      miktar: 25
+      odul:
+        xp: 100
+        esyalar: ["ARROW:32"]
+    balik:
+      ad: "<aqua>15 Balık Tut"
+      ikon: FISHING_ROD
+      tur: BALIK
+      miktar: 15
+      odul:
+        xp: 80
+        esyalar: ["COOKED_COD:8"]
+    bugday:
+      ad: "<yellow>64 Buğday Hasat Et"
+      ikon: WHEAT
+      tur: KAZ
+      hedef: [WHEAT]
+      miktar: 64
+      odul:
+        xp: 60
+        esyalar: ["BONE_MEAL:16"]
+    yuru:
+      ad: "<green>2000 Blok Yürü"
+      ikon: LEATHER_BOOTS
+      tur: YURU
+      miktar: 2000
+      odul:
+        xp: 50
+        esyalar: ["COOKED_BEEF:8"]
+    oyna:
+      ad: "<light_purple>30 Dakika Oyna"
+      ikon: CLOCK
+      tur: OYNA
+      miktar: 30
+      odul:
+        xp: 100
+
+haftalik:
+  adet: 3
+  bonus:
+    xp: 1000
+    esyalar: ["DIAMOND:8", "GOLDEN_APPLE:2"]
+  gorevler:
+    zombi:
+      ad: "<green>300 Zombi Öldür"
+      ikon: ZOMBIE_HEAD
+      tur: OLDUR
+      hedef: [ZOMBIE, ZOMBIE_VILLAGER, HUSK, DROWNED]
+      miktar: 300
+      odul:
+        xp: 500
+        esyalar: ["DIAMOND:3"]
+    tas:
+      ad: "<gray>2000 Taş Kaz"
+      ikon: IRON_PICKAXE
+      tur: KAZ
+      hedef: [STONE, DEEPSLATE, COBBLESTONE, COBBLED_DEEPSLATE, GRANITE, DIORITE, ANDESITE, TUFF]
+      miktar: 2000
+      odul:
+        xp: 400
+        esyalar: ["IRON_BLOCK:2"]
+    elmas:
+      ad: "<aqua>20 Elmas Cevheri Kaz"
+      ikon: DIAMOND_ORE
+      tur: KAZ
+      hedef: ["#diamond_ores"]
+      miktar: 20
+      odul:
+        xp: 600
+        esyalar: ["EMERALD:16"]
+    buyu:
+      ad: "<light_purple>5 Kez Büyü Bas"
+      ikon: ENCHANTING_TABLE
+      tur: BUYULE
+      miktar: 5
+      odul:
+        xp: 300
+        esyalar: ["LAPIS_LAZULI:32"]
+    ticaret:
+      ad: "<green>20 Köylü Ticareti Yap"
+      ikon: EMERALD
+      tur: TICARET
+      miktar: 20
+      odul:
+        xp: 300
+        esyalar: ["EMERALD:10"]
+    ciftlestir:
+      ad: "<yellow>30 Hayvan Çiftleştir"
+      ikon: WHEAT
+      tur: CIFTLESTIR
+      miktar: 30
+      odul:
+        xp: 300
+        esyalar: ["GOLDEN_CARROT:16"]
+
+aylik:
+  adet: 2
+  bonus:
+    xp: 3000
+    esyalar: ["NETHERITE_INGOT:1", "ENCHANTED_GOLDEN_APPLE:1"]
+  gorevler:
+    mob:
+      ad: "<red>2000 Mob Öldür"
+      ikon: NETHERITE_SWORD
+      tur: OLDUR
+      miktar: 2000
+      odul:
+        xp: 2000
+        esyalar: ["DIAMOND_BLOCK:2"]
+    kaz:
+      ad: "<gray>15000 Blok Kaz"
+      ikon: DIAMOND_PICKAXE
+      tur: KAZ
+      miktar: 15000
+      odul:
+        xp: 2000
+        esyalar: ["DIAMOND_BLOCK:2"]
+    elmas:
+      ad: "<aqua>60 Elmas Cevheri Kaz"
+      ikon: DIAMOND
+      tur: KAZ
+      hedef: ["#diamond_ores"]
+      miktar: 60
+      odul:
+        xp: 2500
+        esyalar: ["NETHERITE_SCRAP:2"]
+    oyna:
+      ad: "<light_purple>10 Saat Oyna"
+      ikon: CLOCK
+      tur: OYNA
+      miktar: 600
+      odul:
+        xp: 1500
+        esyalar: ["TOTEM_OF_UNDYING:1"]

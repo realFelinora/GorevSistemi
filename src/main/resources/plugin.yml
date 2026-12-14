@@ -1,0 +1,26 @@
+name: GorevSistemi
+version: '${version}'
+main: dev.felinora.gorevsistemi.GorevSistemi
+api-version: '1.20'
+author: realFelinora
+description: Günlük, haftalık ve aylık görevler - ilerleme çubuğu, ödüller, oyun içi düzenleme.
+commands:
+  gunlukgorev:
+    description: Günlük görevler
+    aliases: [gunluk, dailyquest, gg]
+  haftalikgorev:
+    description: Haftalık görevler
+    aliases: [haftalik, weeklyquest]
+  aylikgorev:
+    description: Aylık görevler
+    aliases: [aylik, monthlyquest]
+  gorevler:
+    description: Görev menüsü
+    aliases: [gorev, quests]
+permissions:
+  gorevsistemi.kullan:
+    description: Görev menülerini açar
+    default: true
+  gorevsistemi.admin:
+    description: Görevleri, ödülleri ve oyuncu ilerlemesini düzenler
+    default: op
